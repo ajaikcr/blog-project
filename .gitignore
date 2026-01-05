@@ -1,8 +1,40 @@
-*.pyc
-__pycache__/
-db.sqlite3
-media/
-.DS_Store
-*.swp
-*.bak
+*.py[cod]
 
+# C extensions
+*.so
+
+# Packages
+*.egg
+*.egg-info
+dist/
+build/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+venv/
+pyvenv.cfg
+.venv/
+
+# Django
+docs/_build/
+staticfiles/
+media/
+db.sqlite3
+
+# OS related
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
